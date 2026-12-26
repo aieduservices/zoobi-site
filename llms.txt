@@ -1,0 +1,13 @@
+# AiEdu Services
+
+> AiEdu Services makes education accessible with AI. Its main product is Zoobi, an AI-powered personalised learning app. It also publishes two satirical road-safety apps for Indian riders.
+
+## Main site
+- [AiEdu Services and Zoobi](https://aieduservices.com/): AI-powered, adaptive, personalised learning for everyone
+
+## Apps
+- [Dear Government](https://deargormint.com/) (also known as Dear Gormint): bills the government for every pothole on your bike ride and powers a live pothole map of India. [llms.txt](https://deargormint.com/llms.txt)
+- [Dear Gormint](https://deargormint.com/) (also known as Dear Government), same app and website. [llms.txt](https://deargormint.com/llms.txt)
+
+## Credits
+- The pothole-bill idea is by Pankaj Tanwar (original Dear Gormint: https://github.com/Pankajtanwarbanna/dear-gormint)
